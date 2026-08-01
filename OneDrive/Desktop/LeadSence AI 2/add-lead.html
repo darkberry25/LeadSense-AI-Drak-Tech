@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Add Lead | LeadSense AI</title>
+
+<link rel="stylesheet" href="css/add-lead.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>LeadSense AI</h2>
+
+<ul>
+
+<li><a href="dashboard.html">🏠 Dashboard</a></li>
+
+<li><a href="leads.html">👥 Leads</a></li>
+
+<li><a href="add-lead.html" class="active">➕ Add Lead</a></li>
+
+<li><a href="reports.html">📊 Reports</a></li>
+
+<li><a href="settings.html">⚙ Settings</a></li>
+
+<li><a href="index.html">🚪 Logout</a></li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<h1>Add New Lead</h1>
+
+<form id="leadForm">
+
+<div class="row">
+
+<div class="inputBox">
+
+<label>Customer Name</label>
+
+<input type="text" id="customerName" required>
+
+</div>
+
+<div class="inputBox">
+
+<label>Company Name</label>
+
+<input type="text" id="companyName" required>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="inputBox">
+
+<label>Email</label>
+
+<input type="email" id="email" required>
+
+</div>
+
+<div class="inputBox">
+
+<label>Phone</label>
+
+<input type="text" id="phone" required>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="inputBox">
+
+<label>Location</label>
+
+<input type="text" id="location">
+
+</div>
+
+<div class="inputBox">
+
+<label>Industry</label>
+
+<input type="text" id="industry">
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="inputBox">
+
+<label>Budget (₹)</label>
+
+<input type="number" id="budget">
+
+</div>
+
+<div class="inputBox">
+
+<label>Company Size</label>
+
+<input type="number" id="companySize">
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="inputBox">
+
+<label>Lead Source</label>
+
+<select id="source">
+
+<option>Website</option>
+
+<option>Facebook</option>
+
+<option>Instagram</option>
+
+<option>LinkedIn</option>
+
+<option>Referral</option>
+
+</select>
+
+</div>
+
+<div class="inputBox">
+
+<label>Decision Maker</label>
+
+<select id="decisionMaker">
+
+<option>No</option>
+
+<option>Yes</option>
+
+</select>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="inputBox full">
+
+<label>Description</label>
+
+<textarea id="description"></textarea>
+
+</div>
+
+</div>
+
+<div class="scoreCard">
+
+<h2>AI Lead Score</h2>
+
+<h1 id="leadScore">0</h1>
+
+<p id="priority">Low Priority</p>
+
+</div>
+
+<div class="buttons">
+
+<button type="button" id="calculateBtn">
+
+Calculate Score
+
+</button>
+
+<button type="submit">
+
+Save Lead
+
+</button>
+
+<button type="reset">
+
+Reset
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+<script src="js/add-lead.js"></script>
+
+</body>
+
+</html>

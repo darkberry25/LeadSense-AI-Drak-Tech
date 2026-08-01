@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lead Management | LeadSense AI</title>
+
+<link rel="stylesheet" href="css/leads.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<h2>LeadSense AI</h2>
+
+<ul>
+
+<li><a href="dashboard.html">🏠 Dashboard</a></li>
+
+<li><a href="leads.html" class="active">👥 Leads</a></li>
+
+<li><a href="reports.html">📊 Reports</a></li>
+
+<li><a href="settings.html">⚙ Settings</a></li>
+
+<li><a href="index.html">🚪 Logout</a></li>
+
+</ul>
+
+</div>
+
+<!-- Main -->
+
+<div class="main">
+
+<header>
+
+<h1>Lead Management</h1>
+
+<button class="add-btn">+ Add Lead</button>
+
+</header>
+
+<div class="toolbar">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search by Name or Company">
+
+<select id="filter">
+
+<option>All Priority</option>
+
+<option>High</option>
+
+<option>Medium</option>
+
+<option>Low</option>
+
+</select>
+
+</div>
+
+<table id="leadTable">
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Name</th>
+
+<th>Company</th>
+
+<th>Email</th>
+
+<th>Lead Score</th>
+
+<th>Priority</th>
+
+<th>Assigned To</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="leadBody">
+
+</tbody>
+
+
+<tr>
+
+<td>LS001</td>
+
+<td>Rahul Kumar</td>
+
+<td>TCS</td>
+
+<td>rahul@tcs.com</td>
+
+<td>92</td>
+
+<td><span class="high">High</span></td>
+
+<td>Rep A</td>
+
+<td>
+
+<button>Edit</button>
+
+<button>Delete</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>LS002</td>
+
+<td>Priya Sharma</td>
+
+<td>Infosys</td>
+
+<td>priya@infosys.com</td>
+
+<td>76</td>
+
+<td><span class="medium">Medium</span></td>
+
+<td>Rep B</td>
+
+<td>
+
+<button>Edit</button>
+
+<button>Delete</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>LS003</td>
+
+<td>Vikram</td>
+
+<td>Zoho</td>
+
+<td>vikram@zoho.com</td>
+
+<td>45</td>
+
+<td><span class="low">Low</span></td>
+
+<td>Rep C</td>
+
+<td>
+
+<button>Edit</button>
+
+<button>Delete</button>
+
+</td>
+
+</tr>
+
+</table>
+
+</div>
+
+<script src="js/leads.js"></script>
+
+</body>
+
+</html>
